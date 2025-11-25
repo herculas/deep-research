@@ -1,7 +1,7 @@
 import { Application, Router } from "@oak/oak"
 import type { RouterContext } from "@oak/oak"
 
-import { ModelService } from "../service/model.ts"
+import { ModelService } from "./service/model.ts"
 
 const app = new Application()
 const router = new Router()
